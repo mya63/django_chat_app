@@ -1,6 +1,6 @@
-from django.urls import path  # [MYA NEW]
-from .views import chat_view  # [MYA NEW]
+from django.urls import path  # [MYA FIX]
+from .api_views import chat_api  # [MYA FIX]
 
 urlpatterns = [
-    path("chat/", chat_view, name="chat"),  # [MYA NEW]
+    path("api/chat/", chat_api, name="chat_api"),  # [MYA FIX]
 ]
